@@ -1,0 +1,25 @@
+{
+  "name": "dagu-perfume-shop",
+  "version": "1.0.0",
+  "description": "Dagu Perfume - Customer website and storefront",
+  "main": "index.html",
+  "scripts": {
+    "dev": "netlify dev",
+    "dev:vercel": "vercel dev"
+  },
+  "keywords": [
+    "perfume",
+    "ecommerce",
+    "fragrance",
+    "supabase"
+  ],
+  "author": "Dagu Perfume",
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "node-fetch": "^2.6.7"
+  },
+  "engines": {
+    "node": ">=14.x"
+  }
+}

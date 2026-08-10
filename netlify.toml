@@ -1,0 +1,16 @@
+[build]
+  # No build command needed for static site
+  publish = "."
+  
+[functions]
+  # Netlify Functions directory
+  directory = "netlify/functions"
+  
+  # Node.js version
+  node_bundler = "esbuild"
+
+[[redirects]]
+  # Redirect old Vercel API calls to new Netlify functions (if any)
+  from = "/api/send-telegram"
+  to = "/.netlify/functions/send-telegram"
+  status = 200
